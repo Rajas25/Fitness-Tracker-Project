@@ -1,7 +1,7 @@
 // Main.java
 package main;
 
-import ui.FitnessTrackerGUI;
+import main.ui.FitnessTrackerGUI;
 import javax.swing.*;
 
 public class Main {

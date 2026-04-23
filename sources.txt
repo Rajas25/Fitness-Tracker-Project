@@ -1,0 +1,16 @@
+C:\Users\rajas\SEL Project\fitness-tracker\src\main\Main.java
+C:\Users\rajas\SEL Project\fitness-tracker\src\main\ai\CaloriePredictor.java
+C:\Users\rajas\SEL Project\fitness-tracker\src\main\ai\FormAnalyzer.java
+C:\Users\rajas\SEL Project\fitness-tracker\src\main\ai\SimpleNeuralNetwork.java
+C:\Users\rajas\SEL Project\fitness-tracker\src\main\ai\WorkoutRecommender.java
+C:\Users\rajas\SEL Project\fitness-tracker\src\main\database\DataManager.java
+C:\Users\rajas\SEL Project\fitness-tracker\src\main\models\Meal.java
+C:\Users\rajas\SEL Project\fitness-tracker\src\main\models\Progress.java
+C:\Users\rajas\SEL Project\fitness-tracker\src\main\models\User.java
+C:\Users\rajas\SEL Project\fitness-tracker\src\main\models\Workout.java
+C:\Users\rajas\SEL Project\fitness-tracker\src\main\ui\DashboardPanel.java
+C:\Users\rajas\SEL Project\fitness-tracker\src\main\ui\FitnessTrackerGUI.java
+C:\Users\rajas\SEL Project\fitness-tracker\src\main\ui\NutritionPanel.java
+C:\Users\rajas\SEL Project\fitness-tracker\src\main\ui\ProgressPanel.java
+C:\Users\rajas\SEL Project\fitness-tracker\src\main\ui\WorkoutPanel.java
+C:\Users\rajas\SEL Project\fitness-tracker\src\main\utils\ChartGenerator.java
